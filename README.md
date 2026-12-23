@@ -46,8 +46,8 @@ After completing the tutorial or attending the workshop, please fill out our [**
 
 ## Additional Resources
 
-* [**<ins>Tillicum Documentation</ins>**](https://hyak.uw.edu/docs/tillicum/)
-* [**<ins>Open OnDemand Portal</ins>**](https://hyak.uw.edu/docs/ood/start)
-* [**<ins>Our Globus Docs</ins>**](https://hyak.uw.edu/docs/storage/globus)
+* [**<ins>Tillicum Documentation</ins>**](https://hyak.uw.edu/docs/systems/tillicum/get-started)
+* [**<ins>Open OnDemand Portal</ins>**](https://hyak.uw.edu/ood/)
+* [**<ins>Our Globus Docs</ins>**](https://hyak.uw.edu/docs/guides/data-transfer/globus)
 * [**<ins>Globus' Documentation</ins>**](https://docs.globus.org/?_gl=1*da6xxk*_ga*ODMxMTMwMTg2LjE3NTg3MzQ0OTk.*_ga_7ZB89HGG0P*czE3NTk2MTAwNTAkbzckZzAkdDE3NTk2MTAwNTAkajYwJGwwJGgw)
 
