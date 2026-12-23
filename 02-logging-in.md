@@ -22,7 +22,7 @@ Once your account and 2FA are set up, you can use ssh to log into Tillicum. SSH 
 You can use:
 * **PowerShell** or **Command Prompt** (built-in)
 * **Windows Subsystem for Linux** (WSL) if installed
-* Or external tools such as [<ins>**PuTTY**</ins>](https://www.putty.org/) or [<ins>**Git Bash - use "The Bash Shell" with Git installed on Windows from this link for a video with install instructions.**</ins>](https://carpentries.github.io/workshop-template/install_instructions/#shell)
+* Or external tools such as [<ins>**PuTTY**</ins>](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or [<ins>**Git Bash - use "The Bash Shell" with Git installed on Windows from this link for a video with install instructions.**</ins>](https://carpentries.github.io/workshop-template/install_instructions/#shell)
 
 Once you have a shell open, connect to Tillicum by typing:
 

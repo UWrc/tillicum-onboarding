@@ -26,13 +26,11 @@ Tillicum jobs are submitted under a "Quality-of-Service" or **QOS**, which defin
 | **long**        | by request | details TBA       | details TBA           | For special long jobs           |
 | **wide**        | by request | details TBA       | details TBA           | For distributed jobs            |
 
-**Tip**: You must request at least 1 GPU. CPU-only jobs are not allowed.
+**Tip**: CPU-only jobs are permitted. GPU jobs use the base GPU-hour rate; CPU-only jobs use a rate multiplier of 0.016 (approximately $0.02 per CPU-hour).
 
 ## Job Cost Estimates
 
-Tillicum provides usage-based billing:
-
-**Rate:** $0.90 per GPU-hour
+Tillicum provides usage-based billing. See the [current rates on the Tillicum documentation page](https://hyak.uw.edu/docs/systems/tillicum/get-started#pay-as-you-go-by-the-gpu-hour).
 
 **Formula:** GPU Hours = GPUs × Time Used
 
@@ -43,7 +41,7 @@ salloc:     GPUs: 1
 salloc:     CPUs: 1
 salloc:     MEM: 200000 MB
 salloc:     TIME: 1.00 hrs
-salloc: *** COST: $0.90 (Est.)
+salloc: *** COST: $1.23 (Est.)
 ```
 
 Billing is handled monthly through UW-IT’s ITBill system.
